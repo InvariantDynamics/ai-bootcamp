@@ -1,0 +1,10 @@
+# Ollama Cheat Sheet
+
+- `ollama pull qwen2.5-coder:0.5b` - download a small starter model
+- `ollama run qwen2.5-coder:0.5b` - chat with a model
+- `ollama ls` - list installed models
+- `ollama ps` - see running models
+
+Remember: the model runtime is not the same thing as your editor or your project.
+
+Use the exact model tag your instructor assigned for your hardware tier.
