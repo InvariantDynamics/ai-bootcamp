@@ -99,13 +99,33 @@ The first two weeks are designed to replace a few common beginner feelings:
 
 - [SYLLABUS.md](SYLLABUS.md) - learning goals, norms, and grading
 - [SCHEDULE.md](SCHEDULE.md) - week-by-week pacing and session goals
+- [LAUNCH-PACKET.md](LAUNCH-PACKET.md) - shortest path to starting the summer
 - [docs/setup/](docs/setup/) - install, validation, and first-run guidance
 - [lessons/](lessons/) - session-ready teaching modules
 - [exercises/](exercises/) - labs and practice work
 - [projects/](projects/) - capstone tracks and milestones
 - [starter-projects/](starter-projects/) - starter code and starter folders
-- [docs/reference/](docs/reference/) - quick reference sheets
+- [docs/reference/](docs/reference/) - quick reference sheets and glossary
 - [docs/instructors/](docs/instructors/) - runbook, session map, and troubleshooting
+- [CONTRIBUTING.md](CONTRIBUTING.md) - how to improve or adapt the course
+
+## Use or adapt this course
+
+This material is designed to be reused, not just read. You can:
+
+- teach it as written over 8 weeks
+- compress it into a 1-week camp or a 4-week intensive
+- run it as a weekly club or one-on-one tutoring
+- fork it and translate the lessons
+
+See [docs/instructors/adapting-the-course.md](docs/instructors/adapting-the-course.md) for format variants, hardware tiers, and what to keep when time is short.
+
+## License
+
+- Curriculum content (lessons, slides, exercises, instructor docs) is licensed under [CC BY 4.0](LICENSE-CONTENT).
+- Starter project code and scripts are licensed under the [MIT License](LICENSE).
+
+You may reuse and adapt this course with attribution. See [CONTRIBUTING.md](CONTRIBUTING.md) if you want to send improvements back.
 
 ## Tooling stance
 

@@ -4,10 +4,10 @@ Follow this order.
 
 1. Read the hardware notes below.
 2. Get the repo onto the machine.
-2. Use the correct operating system guide.
-3. Install Git and VS Code.
-4. Install Ollama and verify it works.
-5. Add Codex CLI or OpenCode only after the terminal basics are working.
+3. Use the correct operating system guide.
+4. Install Git and VS Code.
+5. Install Ollama and verify it works.
+6. Add Codex CLI or OpenCode only after the terminal basics are working.
 
 ## Day 0 readiness checklist
 
