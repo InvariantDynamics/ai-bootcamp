@@ -17,6 +17,18 @@ For the fastest adult overview of how to begin the summer, read [LAUNCH-PACKET.m
 3. Read [SYLLABUS.md](SYLLABUS.md)
 4. Start with [lessons/01-terminal-basics/README.md](lessons/01-terminal-basics/README.md)
 
+### Working alone
+
+If you are teaching yourself without an instructor:
+
+1. Follow the student path above.
+2. Use [SCHEDULE.md](SCHEDULE.md) as your pacing guide.
+3. Do every exercise before reading its solutions file.
+4. Keep a debugging journal - one line per problem is enough.
+5. Use [docs/reference/glossary.md](docs/reference/glossary.md) when a word is unclear.
+6. When a lesson asks an instructor to demonstrate something, do it yourself and narrate what you expect before running it.
+7. Stop at the end of each session with a commit, even a tiny one.
+
 ### Parent path
 
 Read [docs/parents/README.md](docs/parents/README.md)

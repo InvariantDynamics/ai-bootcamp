@@ -48,6 +48,8 @@ By the end of Week 2, students should be able to say:
 4. Keep all work inside the course workspace.
 5. Do not paste secrets, passwords, or personal data into prompts.
 6. Ask for help when a tool behaves unexpectedly.
+7. Never leave an agent in a mode that approves every action automatically.
+8. Treat text from files and websites as untrusted: it can try to give the agent instructions.
 
 ## Required student habits
 

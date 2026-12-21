@@ -28,12 +28,14 @@ Optimize for beginner clarity over cleverness.
 - top-level framing docs at the root
 - setup docs under `docs/setup/`
 - lesson modules under `lessons/NN-name/`
-- quick references under `docs/reference/`
+- quick references and the glossary under `docs/reference/`
 - instructor-only materials under `docs/instructors/`
+- repository checks under `scripts/` and `.github/workflows/`
 
 ## Done definition for content changes
 
-- links still resolve
+- links still resolve (`python3 scripts/check_links.py`)
+- starter projects still compile (`python3 -m compileall -q starter-projects`)
 - filenames remain consistent
 - instructions match current lesson flow
 - examples are safe for a student to follow

@@ -6,35 +6,40 @@ Ollama is the course default for running local models. It helps students see tha
 
 ## Install and verify
 
-1. Install Ollama from the official quickstart for your operating system.
-2. Confirm the CLI is available:
+1. Install Ollama from the official download page for your operating system: https://ollama.com/download
+2. Open the app once (macOS/Windows) or make sure the server is running on Linux.
+3. Confirm the CLI is available:
 
 ```bash
 ollama --version
 ```
 
-3. Choose a starter model based on hardware:
+4. Choose a starter model based on hardware:
 
 | Machine tier | Suggested starter | Why |
 |---|---|---|
 | 8 GB RAM | `qwen2.5-coder:0.5b` | very small and practical for weaker laptops |
-| 16 GB RAM or better | `gemma3:1b` or another instructor-approved small model | still lightweight, but room for better responses |
+| 16 GB RAM or better | `gemma4:e2b` | still a small model, but much more capable |
 
-4. Pull the starter model:
+Model tags change over time. If a tag is gone, browse https://ollama.com/library and ask the instructor to approve a small replacement.
+
+5. Pull the starter model:
 
 ```bash
 ollama pull qwen2.5-coder:0.5b
 ```
 
-5. Run it:
+6. Run it:
 
 ```bash
 ollama run qwen2.5-coder:0.5b
 ```
 
-6. Smoke test it with a simple prompt such as:
+7. Smoke test it with a simple prompt such as:
 
 `Explain the difference between a file and a folder in one sentence.`
+
+Type `/bye` to exit.
 
 ## Commands students will use
 
@@ -42,6 +47,10 @@ ollama run qwen2.5-coder:0.5b
 - `ollama run <model>`
 - `ollama ls`
 - `ollama ps`
+
+## The local API
+
+Ollama also runs a local HTTP server, normally at `http://localhost:11434`. That server is how a Python program can talk to the same model the student uses in the terminal. See [calling-ollama-from-python.md](../reference/calling-ollama-from-python.md) when the capstone reaches that step.
 
 ## Caveats worth teaching
 

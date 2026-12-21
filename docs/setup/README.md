@@ -5,7 +5,7 @@ Follow this order.
 1. Read the hardware notes below.
 2. Get the repo onto the machine.
 3. Use the correct operating system guide.
-4. Install Git and VS Code.
+4. Install Git, VS Code, and Python 3.
 5. Install Ollama and verify it works.
 6. Add Codex CLI or OpenCode only after the terminal basics are working.
 
@@ -20,6 +20,7 @@ Before the first class, the student should be able to:
 - run `git --version`
 - run `git config user.name`
 - run `git config user.email`
+- run `python3 --version`
 - run `ollama --version`
 - run one successful Ollama prompt
 
@@ -38,8 +39,13 @@ Optional later:
 
 Use one of these paths:
 
-1. **Download and unzip** the repo into a dedicated course folder.
-2. **Clone with Git** if the student is already comfortable doing that.
+1. **Clone with Git** (preferred once the student has Git installed):
+
+   ```bash
+   git clone https://github.com/InvariantDynamics/ai-bootcamp.git
+   ```
+
+2. **Download and unzip** the repo from GitHub if Git is not ready yet.
 
 After that:
 
@@ -54,6 +60,7 @@ If the student cannot get this far, stop and fix this before trying Ollama or ag
 
 - macOS: [macos.md](macos.md)
 - Windows with WSL2: [windows-wsl.md](windows-wsl.md)
+- Linux: [linux.md](linux.md)
 - Ollama: [ollama.md](ollama.md)
 - Codex CLI: [codex-cli.md](codex-cli.md)
 - OpenCode: [opencode.md](opencode.md)
@@ -67,6 +74,7 @@ Before the first AI lesson, the student should be able to run:
 - `git --version`
 - `git config user.name`
 - `git config user.email`
+- `python3 --version`
 - `ollama --version`
 
 The student should also be able to:

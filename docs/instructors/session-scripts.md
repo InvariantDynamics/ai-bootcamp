@@ -119,3 +119,121 @@ Each student should end with:
 Say:
 
 “Today you learned that Git is not paperwork. It is a way to experiment without relying on fear or memory.”
+
+## Session 5 Script: The model runs on this machine
+
+### Purpose
+
+The student should leave feeling: “The AI is software running here, and I can inspect what it is doing.”
+
+### Opening hook
+
+Say:
+
+“Until now the computer answered because a program followed exact rules. Today a program answers in language. It is still software. Let’s find where it lives and what it costs.”
+
+### First 10 minutes
+
+1. Run `ollama --version`.
+2. Run `ollama ls` and read the list together.
+3. Explain the three layers: terminal, Ollama server, model.
+4. Pull the approved small model.
+5. Run one prompt in the terminal.
+
+### Main beat
+
+1. Ask the same question twice with slightly different wording.
+2. Compare the answers out loud.
+3. Ask: “Which part is the model, and which part is the program around it?”
+4. Open a second terminal and run `ollama ps`.
+5. Say: “There is a real process using real memory on this machine.”
+
+### Safe wobble
+
+1. Ask for something the small model is likely to get wrong, such as a precise date or a count of words.
+2. Check the answer by hand.
+3. Say: “Confident language is not evidence.”
+
+### Phrases to use
+
+- “This is software, not a person.”
+- “The model predicts text; it does not look things up unless a tool does that.”
+- “Small model, small machine, real tradeoffs.”
+- “What would you check before trusting that?”
+
+### Visible win
+
+Each student should end with:
+
+- one successful local prompt
+- the exact model tag written down
+- one sentence about a limit they observed
+
+### Exit line
+
+Say:
+
+“Today you ran a model yourself. You own the compute, the privacy, and the delay. That is the difference between local and cloud.”
+
+## Session 6 Script: Compare and doubt
+
+### Purpose
+
+The student should leave feeling: “I can compare two AI answers instead of accepting the first one.”
+
+### Opening hook
+
+Say:
+
+“A single answer tells you almost nothing. Two answers with a reason tells you something.”
+
+### Main beat
+
+1. Pick one task: explain a Git error, write a quiz question, or summarize a short file.
+2. Run it with two different prompts.
+3. Write down what was right, what was wrong, and what you would verify.
+4. Try the same prompt on a larger model if the hardware allows.
+
+### Visible win
+
+A short comparison table with a final sentence: “I would trust this one because...”
+
+### Exit line
+
+Say:
+
+“You are not collecting answers. You are building judgment about answers.”
+
+## Session 9 Script: The capstone is a scope decision
+
+### Purpose
+
+The student should leave with a chosen track, a running starter, and a one-sentence definition of done.
+
+### Main beat
+
+1. Open the track list.
+2. Read two tracks aloud and compare what each one teaches.
+3. Open the matching starter and run it together.
+4. Write the minimum working version in one sentence.
+5. Write three manual tests before touching the code.
+6. Commit the untouched starter so the starting point is recoverable.
+
+### Phrases to use
+
+- “What is the smallest version that still counts?”
+- “What are you postponing on purpose?”
+- “A commit now gives you a way back.”
+
+### Visible win
+
+- a running starter
+- one sentence of scope
+- three test cases
+- a first commit
+
+### Exit line
+
+Say:
+
+“Today you chose a boundary. That is the hardest part of building.”

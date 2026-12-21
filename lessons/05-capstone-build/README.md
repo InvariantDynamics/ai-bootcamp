@@ -30,3 +30,4 @@ Students can:
 - [slides.md](slides.md)
 - [exercises.md](exercises.md)
 - [solutions.md](solutions.md)
+- Model-calling reference for Session 11: [../../docs/reference/calling-ollama-from-python.md](../../docs/reference/calling-ollama-from-python.md)

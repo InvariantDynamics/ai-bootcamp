@@ -13,12 +13,25 @@ Do not start the course with Codex CLI. Install it only after the student can al
 - explain what a repository is
 - explain why command approval matters
 
-## Install notes
+## Install
 
-- current docs support installation through npm or Homebrew
-- current docs support sign-in through a ChatGPT account or API key
-- if used on Windows, WSL2 is the safer default classroom recommendation
-- adults should manage any paid account or API-key decisions
+On macOS or Linux (including WSL):
+
+```bash
+curl -fsSL https://chatgpt.com/codex/install.sh | sh
+```
+
+The official page (https://developers.openai.com/codex/cli/) also lists npm and Homebrew options. Windows students should use WSL2.
+
+## Sign in
+
+Run:
+
+```bash
+codex
+```
+
+The first run offers **Sign in with ChatGPT** or another available sign-in method. Adults should manage any paid account or API-key decisions.
 
 ## First-day posture
 
@@ -33,7 +46,7 @@ The student is ready for Codex CLI only if they can already:
 
 ## Install and verify
 
-After following the current official install path approved by the instructor, verify:
+After installation:
 
 ```bash
 codex --help
@@ -61,7 +74,7 @@ Recommended day-1 posture:
 
 ## Ollama tie-in
 
-Codex can also be launched through Ollama integrations for local-model-oriented workflows, but that should be treated as an advanced option, not day-one setup.
+Codex can be launched through Ollama integrations (`ollama launch codex`) for local-model workflows, but that is an advanced option, not day-one setup.
 
 ## Student rule
 

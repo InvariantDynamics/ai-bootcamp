@@ -1,0 +1,10 @@
+# Normalize line endings across macOS, Linux, and Windows/WSL.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.pyc binary
