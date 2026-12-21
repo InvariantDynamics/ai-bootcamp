@@ -1,5 +1,7 @@
 # Local AI and Terminal Coding Lab
 
+[![checks](https://github.com/InvariantDynamics/ai-bootcamp/actions/workflows/ci.yml/badge.svg)](https://github.com/InvariantDynamics/ai-bootcamp/actions/workflows/ci.yml)
+
 This repository is a turn-key summer course for teaching a teenager how to use the terminal, Git, local models with Ollama, and coding agents such as Codex CLI and OpenCode without treating AI like magic.
 
 The goal is not to let AI think for the student. The goal is to help the student understand the machine, the model runtime, the coding harness, and the project itself.
